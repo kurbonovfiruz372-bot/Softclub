@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - SoftClub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="flex-between">
+                <a href="index.html" class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="#3b82f6"/>
+                        <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>SoftClub</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="courses.html" class="nav-link">Courses</a>
+                    <a href="reviews.html" class="nav-link active">Reviews</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="flex gap-2">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                        </svg>
+                        <svg class="moon-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+                        </svg>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary btn-sm">Sign Up</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="container">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="courses.html" class="mobile-nav-link">Courses</a>
+            <a href="about.html" class="mobile-nav-link">About</a>
+            <a href="reviews.html" class="mobile-nav-link active">Reviews</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="text-center">
+                    <h1>Student Reviews</h1>
+                    <p>See what our students have to say about their learning experience</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overall Rating -->
+        <section class="overall-rating">
+            <div class="container">
+                <div class="rating-summary card">
+                    <div class="rating-overview">
+                        <div class="rating-score">
+                            <h2 class="text-accent">4.9</h2>
+                            <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="text-muted">Based on 2,345 reviews</p>
+                        </div>
+                        <div class="rating-breakdown">
+                            <div class="rating-bar">
+                                <span class="rating-label">5 stars</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 85%;"></div>
+                                </div>
+                                <span class="rating-count">85%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span class="rating-label">4 stars</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 10%;"></div>
+                                </div>
+                                <span class="rating-count">10%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span class="rating-label">3 stars</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 3%;"></div>
+                                </div>
+                                <span class="rating-count">3%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span class="rating-label">2 stars</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 1%;"></div>
+                                </div>
+                                <span class="rating-count">1%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span class="rating-label">1 star</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 1%;"></div>
+                                </div>
+                                <span class="rating-count">1%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Grid -->
+        <section class="reviews-section">
+            <div class="container">
+                <div class="reviews-grid grid grid-3">
+                    <!-- Review 1 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop" alt="John Doe">
+                                <div>
+                                    <h4>John Doe</h4>
+                                    <p class="text-muted">Frontend Developer at Google</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"SoftClub changed my career. The React course was incredibly comprehensive and the instructor was amazing. I landed my dream job within 3 months of completing the course!"</p>
+                        <div class="review-meta">
+                            <span class="review-course">React Masterclass</span>
+                            <span class="review-date">2 weeks ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop" alt="Sarah Johnson">
+                                <div>
+                                    <h4>Sarah Johnson</h4>
+                                    <p class="text-muted">Data Analyst at Microsoft</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"The Python for Data Science course gave me the skills I needed to transition into a data analyst role. The projects were real-world and very practical. Highly recommend!"</p>
+                        <div class="review-meta">
+                            <span class="review-course">Python for Data Science</span>
+                            <span class="review-date">1 month ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="Mike Chen">
+                                <div>
+                                    <h4>Mike Chen</h4>
+                                    <p class="text-muted">Full Stack Developer at Amazon</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"Best online learning platform I've used. The UI is beautiful, the content is top-notch, and the support team is always helpful. The instructors are industry experts who really know their stuff."</p>
+                        <div class="review-meta">
+                            <span class="review-course">Node.js & Express Mastery</span>
+                            <span class="review-date">3 weeks ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Emily Watson">
+                                <div>
+                                    <h4>Emily Watson</h4>
+                                    <p class="text-muted">UI/UX Designer at Apple</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"The UI/UX Design Fundamentals course was exactly what I needed to start my design career. The curriculum is well-structured and the feedback from instructors is invaluable."</p>
+                        <div class="review-meta">
+                            <span class="review-course">UI/UX Design Fundamentals</span>
+                            <span class="review-date">1 month ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 5 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop" alt="David Kim">
+                                <div>
+                                    <h4>David Kim</h4>
+                                    <p class="text-muted">ML Engineer at Tesla</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"The Machine Learning A-Z course is comprehensive and covers everything from basics to advanced topics. The hands-on projects helped me build a strong portfolio."</p>
+                        <div class="review-meta">
+                            <span class="review-course">Machine Learning A-Z</span>
+                            <span class="review-date">2 months ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 6 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=60&h=60&fit=crop" alt="Lisa Anderson">
+                                <div>
+                                    <h4>Lisa Anderson</h4>
+                                    <p class="text-muted">DevOps Engineer at Netflix</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"The Docker & Kubernetes course was exactly what I needed to advance my DevOps career. The instructor explains complex concepts in a way that's easy to understand."</p>
+                        <div class="review-meta">
+                            <span class="review-course">Docker & Kubernetes</span>
+                            <span class="review-date">3 weeks ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 7 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=60&h=60&fit=crop" alt="James Wilson">
+                                <div>
+                                    <h4>James Wilson</h4>
+                                    <p class="text-muted">Software Engineer at Meta</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"JavaScript Advanced Concepts took me from intermediate to advanced level. The deep dive into closures, prototypes, and async programming was incredibly valuable."</p>
+                        <div class="review-meta">
+                            <span class="review-course">JavaScript Advanced Concepts</span>
+                            <span class="review-date">1 month ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 8 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=60&h=60&fit=crop" alt="Anna Martinez">
+                                <div>
+                                    <h4>Anna Martinez</h4>
+                                    <p class="text-muted">Product Designer at Spotify</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"Figma for Designers is the best design tool course I've taken. The instructor's teaching style is engaging and the projects are fun and practical."</p>
+                        <div class="review-meta">
+                            <span class="review-course">Figma for Designers</span>
+                            <span class="review-date">2 weeks ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 9 -->
+                    <div class="review-card card">
+                        <div class="review-header">
+                            <div class="review-author">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=60&h=60&fit=crop" alt="Robert Taylor">
+                                <div>
+                                    <h4>Robert Taylor</h4>
+                                    <p class="text-muted">AI Researcher at OpenAI</p>
+                                </div>
+                            </div>
+                            <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"The AI & ChatGPT Integration course is cutting-edge. I learned how to build real applications with LLMs. The content is always up-to-date with the latest developments."</p>
+                        <div class="review-meta">
+                            <span class="review-course">AI & ChatGPT Integration</span>
+                            <span class="review-date">1 week ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More -->
+                <div class="text-center mt-5">
+                    <button class="btn btn-outline btn-lg">Load More Reviews</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content text-center">
+                    <h2>Ready to Join Our Community?</h2>
+                    <p>Start your learning journey today and become our next success story</p>
+                    <div class="flex gap-3 flex-center mt-4">
+                        <a href="courses.html" class="btn btn-primary btn-lg">Browse Courses</a>
+                        <a href="contact.html" class="btn btn-secondary btn-lg">Get Started Free</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid grid-4">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#3b82f6"/>
+                            <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>SoftClub</span>
+                    </div>
+                    <p class="mt-2">Empowering the next generation of IT professionals with world-class education.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Frontend Development</a></li>
+                        <li><a href="courses.html">Backend Development</a></li>
+                        <li><a href="courses.html">UI/UX Design</a></li>
+                        <li><a href="courses.html">Data Science</a></li>
+                        <li><a href="courses.html">Machine Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-5 pt-4">
+                <div class="flex-between">
+                    <p>&copy; 2024 SoftClub. All rights reserved.</p>
+                    <p>Made with ❤️ for learners worldwide</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

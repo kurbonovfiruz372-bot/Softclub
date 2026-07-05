@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details - SoftClub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="flex-between">
+                <a href="index.html" class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="#3b82f6"/>
+                        <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>SoftClub</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="courses.html" class="nav-link">Courses</a>
+                    <a href="reviews.html" class="nav-link">Reviews</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="flex gap-2">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                        </svg>
+                        <svg class="moon-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+                        </svg>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary btn-sm">Sign Up</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="container">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="courses.html" class="mobile-nav-link">Courses</a>
+            <a href="about.html" class="mobile-nav-link">About</a>
+            <a href="reviews.html" class="mobile-nav-link">Reviews</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Course Banner -->
+        <section class="course-banner">
+            <div class="container">
+                <div class="course-banner-content">
+                    <span class="badge badge-primary">Frontend</span>
+                    <h1>React Masterclass</h1>
+                    <p class="course-banner-description">Build modern web applications with React, hooks, and state management. Master the most popular JavaScript library for building user interfaces.</p>
+                    <div class="course-banner-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Rating</span>
+                            <span class="meta-value">⭐ 4.9 (2,345 reviews)</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Students</span>
+                            <span class="meta-value">👥 12,345 enrolled</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Duration</span>
+                            <span class="meta-value">⏱️ 24 hours</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Lessons</span>
+                            <span class="meta-value">📚 24 lessons</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-banner-image">
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=500&fit=crop" alt="React Course">
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Content -->
+        <section class="course-content-section">
+            <div class="container">
+                <div class="grid grid-3">
+                    <!-- Main Content -->
+                    <div class="course-main" style="grid-column: span 2;">
+                        <div class="card">
+                            <h2>About This Course</h2>
+                            <p>This comprehensive React masterclass will take you from beginner to advanced level. You'll learn how to build modern, responsive web applications using React, the most popular JavaScript library for building user interfaces.</p>
+                            <p>Throughout this course, you'll work on real-world projects and gain hands-on experience with React's core concepts, including components, state management, hooks, and routing. By the end of the course, you'll have the skills to build professional-grade React applications.</p>
+                            
+                            <h3 class="mt-4">What You'll Learn</h3>
+                            <ul class="learning-objectives">
+                                <li>✓ Build modern React applications from scratch</li>
+                                <li>✓ Understand React's component-based architecture</li>
+                                <li>✓ Master React hooks (useState, useEffect, useContext, etc.)</li>
+                                <li>✓ Implement state management with Redux and Context API</li>
+                                <li>✓ Add routing with React Router</li>
+                                <li>✓ Optimize React applications for performance</li>
+                                <li>✓ Test React applications with Jest and React Testing Library</li>
+                                <li>✓ Deploy React applications to production</li>
+                            </ul>
+
+                            <h3 class="mt-4">Prerequisites</h3>
+                            <ul class="prerequisites">
+                                <li>Basic knowledge of HTML, CSS, and JavaScript</li>
+                                <li>Familiarity with ES6+ JavaScript features</li>
+                                <li>Understanding of DOM manipulation</li>
+                                <li>No prior React experience required</li>
+                            </ul>
+                        </div>
+
+                        <!-- Curriculum -->
+                        <div class="card mt-4">
+                            <h2>Course Curriculum</h2>
+                            <div class="curriculum">
+                                <div class="curriculum-module">
+                                    <div class="module-header">
+                                        <h3>Module 1: Introduction to React</h3>
+                                        <span class="module-lessons">4 lessons</span>
+                                    </div>
+                                    <div class="module-content">
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">What is React?</span>
+                                            <span class="lesson-duration">15 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Setting Up Your Development Environment</span>
+                                            <span class="lesson-duration">20 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Your First React Component</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">💻</span>
+                                            <span class="lesson-title">Exercise: Build a Simple Component</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="curriculum-module">
+                                    <div class="module-header">
+                                        <h3>Module 2: React Components & Props</h3>
+                                        <span class="module-lessons">5 lessons</span>
+                                    </div>
+                                    <div class="module-content">
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Understanding Components</span>
+                                            <span class="lesson-duration">20 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Props and Data Flow</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Component Composition</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Conditional Rendering</span>
+                                            <span class="lesson-duration">20 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">💻</span>
+                                            <span class="lesson-title">Exercise: Build a Component Library</span>
+                                            <span class="lesson-duration">45 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="curriculum-module">
+                                    <div class="module-header">
+                                        <h3>Module 3: State & Hooks</h3>
+                                        <span class="module-lessons">6 lessons</span>
+                                    </div>
+                                    <div class="module-content">
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Introduction to State</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">useState Hook Deep Dive</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">useEffect Hook Explained</span>
+                                            <span class="lesson-duration">35 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Custom Hooks</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">useContext & useReducer</span>
+                                            <span class="lesson-duration">40 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">💻</span>
+                                            <span class="lesson-title">Exercise: Build a Stateful App</span>
+                                            <span class="lesson-duration">60 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="curriculum-module">
+                                    <div class="module-header">
+                                        <h3>Module 4: React Router</h3>
+                                        <span class="module-lessons">4 lessons</span>
+                                    </div>
+                                    <div class="module-content">
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Introduction to Routing</span>
+                                            <span class="lesson-duration">20 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Setting Up React Router</span>
+                                            <span class="lesson-duration">25 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Route Parameters & Navigation</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">💻</span>
+                                            <span class="lesson-title">Exercise: Build a Multi-Page App</span>
+                                            <span class="lesson-duration">45 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="curriculum-module">
+                                    <div class="module-header">
+                                        <h3>Module 5: State Management with Redux</h3>
+                                        <span class="module-lessons">5 lessons</span>
+                                    </div>
+                                    <div class="module-content">
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Why Redux?</span>
+                                            <span class="lesson-duration">20 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Redux Fundamentals</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Redux Toolkit</span>
+                                            <span class="lesson-duration">35 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">📹</span>
+                                            <span class="lesson-title">Connecting Redux to React</span>
+                                            <span class="lesson-duration">30 min</span>
+                                        </div>
+                                        <div class="lesson-item">
+                                            <span class="lesson-icon">💻</span>
+                                            <span class="lesson-title">Exercise: Build a Redux App</span>
+                                            <span class="lesson-duration">60 min</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reviews -->
+                        <div class="card mt-4">
+                            <h2>Student Reviews</h2>
+                            <div class="reviews-list">
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="review-author">
+                                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop" alt="John Doe">
+                                            <div>
+                                                <h4>John Doe</h4>
+                                                <p class="text-muted">Frontend Developer</p>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <p>"This course is absolutely amazing! The instructor explains everything clearly and the projects are really helpful. I landed my dream job at a tech company after completing this course."</p>
+                                </div>
+
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="review-author">
+                                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop" alt="Sarah Johnson">
+                                            <div>
+                                                <h4>Sarah Johnson</h4>
+                                                <p class="text-muted">Software Engineer</p>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <p>"Best React course I've ever taken. The curriculum is well-structured and covers everything from basics to advanced topics. Highly recommended for anyone wanting to learn React!"</p>
+                                </div>
+
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="review-author">
+                                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" alt="Mike Chen">
+                                            <div>
+                                                <h4>Mike Chen</h4>
+                                                <p class="text-muted">Full Stack Developer</p>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <p>"The instructor's teaching style is excellent. Complex concepts are broken down into easy-to-understand lessons. The hands-on projects really helped solidify my knowledge."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="course-sidebar">
+                        <div class="card course-pricing-card">
+                            <div class="pricing-header">
+                                <span class="price">$99</span>
+                                <span class="price-original">$199</span>
+                                <span class="discount">50% OFF</span>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-lg" style="width: 100%;">Enroll Now</a>
+                            <p class="text-center text-muted mt-2" style="font-size: 0.875rem;">30-day money-back guarantee</p>
+                            
+                            <div class="pricing-features mt-4">
+                                <h4>This course includes:</h4>
+                                <ul>
+                                    <li>✓ 24 hours of video content</li>
+                                    <li>✓ 24 downloadable resources</li>
+                                    <li>✓ 5 coding exercises</li>
+                                    <li>✓ 3 real-world projects</li>
+                                    <li>✓ Certificate of completion</li>
+                                    <li>✓ Lifetime access</li>
+                                    <li>✓ Access on mobile and TV</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="card mt-4">
+                            <h4>Instructor</h4>
+                            <div class="instructor-info">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop" alt="Instructor">
+                                <div>
+                                    <h5>Alex Thompson</h5>
+                                    <p class="text-muted">Senior React Developer</p>
+                                    <p class="text-muted">⭐ 4.9 Rating</p>
+                                    <p class="text-muted">👥 50,000 Students</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid grid-4">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#3b82f6"/>
+                            <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>SoftClub</span>
+                    </div>
+                    <p class="mt-2">Empowering the next generation of IT professionals with world-class education.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Frontend Development</a></li>
+                        <li><a href="courses.html">Backend Development</a></li>
+                        <li><a href="courses.html">UI/UX Design</a></li>
+                        <li><a href="courses.html">Data Science</a></li>
+                        <li><a href="courses.html">Machine Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-5 pt-4">
+                <div class="flex-between">
+                    <p>&copy; 2024 SoftClub. All rights reserved.</p>
+                    <p>Made with ❤️ for learners worldwide</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
